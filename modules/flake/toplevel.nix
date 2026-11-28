@@ -40,6 +40,7 @@
       helium = import ../../overlays/helium.nix { };
       hex = import ../../overlays/hex.nix { };
       ical = import ../../overlays/ical.nix { };
+      karagoz-mcp = import ../../overlays/karagoz-mcp.nix { };
       lookaway = import ../../overlays/lookaway.nix { };
       opencode = import ../../overlays/opencode.nix { };
       opencode-antigravity-acp = import ../../overlays/opencode-antigravity-acp.nix { };

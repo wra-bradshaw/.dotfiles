@@ -14,9 +14,14 @@ in
 {
   programs.opencode = {
     enable = true;
-    extraPackages = with pkgs; [
-      nodejs
-    ];
+    extraPackages =
+      with pkgs;
+      [
+        nodejs
+      ]
+      ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
+        karagoz-mcp
+      ];
     cli = {
       theme.name = "system";
       diffs.wrap = "word";
@@ -45,6 +50,16 @@ in
         hark = {
           type = "remote";
           url = "https://hark.fyi/mcp";
+        };
+      }
+      // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
+        karagoz = {
+          type = "local";
+          command = [
+            "${pkgs.karagoz-mcp}/bin/karagoz"
+            "mcp"
+          ];
+          enabled = true;
         };
       };
     };

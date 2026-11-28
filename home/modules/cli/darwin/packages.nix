@@ -4,6 +4,7 @@
     container
     apfel-llm
     codex
+    karagoz-mcp
     ngrok
     openconnect
     snap
