@@ -374,6 +374,7 @@
         html.enable = true;
         jsonls.enable = true;
         cssls.enable = true;
+        biome.enable = true;
         eslint.enable = true;
         jdtls.enable = true;
         # vue_ls.enable = true;
@@ -540,7 +541,7 @@
               then
                 return
               end
-              return { timeout_ms = 500 }
+              return {}
             end
           '';
           notify_on_error = true;
@@ -580,56 +581,73 @@
             javascript = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             javascriptreact = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             typescript = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             typescriptreact = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             html = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             vue = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             astro = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             svelte = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             css = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             scss = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             json = {
               __unkeyed-1 = "biome";
               __unkeyed-2 = "prettierd";
+              stop_after_first = true;
+              timeout_ms = 5000;
+            };
+            jsonc = {
+              __unkeyed-1 = "biome";
+              __unkeyed-2 = "prettierd";
+              stop_after_first = true;
               timeout_ms = 5000;
             };
             nix = {
@@ -660,7 +678,6 @@
           };
           formatters = {
             biome = {
-              command = pkgs.lib.getExe pkgs.biome;
               require_cwd = true;
             };
             shellcheck = {
