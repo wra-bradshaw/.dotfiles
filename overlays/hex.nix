@@ -2,11 +2,11 @@ _:
 (_final: prev: {
   hex = prev.stdenv.mkDerivation {
     pname = "hex";
-    version = "3.4.0";
+    version = "3.5.2";
 
     src = prev.fetchurl {
-      url = "https://github.com/anomalyco/hex/releases/download/v3.4.0/hex-3.4.0-macos-arm64.dmg";
-      hash = "sha256-GnHmKVWSTk5RwoyjxYZ632xq8vwpF5o1TwhDNDp6/EQ=";
+      url = "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-macos-arm64.dmg";
+      hash = "sha256-droYoowNmsfeFPk3ggXMMNlpcyudXBAXTGqfLo2a0lA=";
     };
 
     nativeBuildInputs = [ prev._7zz ];
