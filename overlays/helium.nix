@@ -1,6 +1,6 @@
 _: _final: prev:
 let
-  version = "0.22.5.1";
+  version = "0.22.6.1";
 in
 {
   helium =
@@ -10,7 +10,7 @@ in
         inherit version;
         src = prev.fetchurl {
           url = "https://github.com/imputnet/helium-macos/releases/download/${version}/helium_${version}_arm64-macos.dmg";
-          hash = "sha256-fXgPOc9TLt0FVn0JhNc+Cyvy1Q/Lyd/JsLa0bhlEhLM=";
+          hash = "sha256-bM+6jmKf4UV3SMhATeZKkg5bCU1fg+LxnFjI/fJryNA=";
         };
         nativeBuildInputs = [
           prev._7zz
@@ -42,7 +42,7 @@ in
         inherit version;
         src = prev.fetchurl {
           url = "https://github.com/imputnet/helium-linux/releases/download/${version}/helium-${version}-arm64.AppImage";
-          hash = "sha256-RpWm+F7ZUi/hGpvtmKkd8Dn0uzLRE8YVyZLM4z+I5Eo=";
+          hash = "sha256-cWMVhtN0lkoIWueQEjWeuaZaKX4jSIJvZ+bsyQi9ucM=";
         };
         meta.mainProgram = "helium";
       };
