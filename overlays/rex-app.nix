@@ -2,14 +2,14 @@ _:
 (_final: prev: {
   rex-app = prev.stdenv.mkDerivation (finalAttrs: {
     pname = "rex";
-    version = "0.1.0";
-    build = "2181";
+    version = "1.0.0";
+    build = "2272";
 
     # The versioned URL comes from the Sparkle feed the app ships with
     # (SUFeedURL in Info.plist); `latest.dmg` currently serves this same file.
     src = prev.fetchurl {
       url = "https://blob.superlogical.com/public/rex-app/preview/Rex-${finalAttrs.version}-${finalAttrs.build}.dmg";
-      hash = "sha256-T8jTPn+5cV8XtYMXzIrueqAu3+Uavn4Scv7DyMR2rb0=";
+      hash = "sha256-fZLl/kJQfrU/VMdDCTzHzBhooo2rhAP4WaOyf8GuBjM=";
     };
 
     nativeBuildInputs = [ prev._7zz ];
