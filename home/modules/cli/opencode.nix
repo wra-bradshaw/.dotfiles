@@ -4,13 +4,6 @@
   lib,
   ...
 }:
-let
-  heliumUserDataDir =
-    if pkgs.stdenv.hostPlatform.isDarwin then
-      "${config.home.homeDirectory}/Library/Application Support/net.imput.helium"
-    else
-      "${config.home.homeDirectory}/.config/helium";
-in
 {
   programs.opencode = {
     enable = true;
@@ -18,6 +11,7 @@ in
       with pkgs;
       [
         nodejs
+        opencode-browse
       ]
       ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
         karagoz-mcp
@@ -38,13 +32,15 @@ in
     '';
     settings = {
       mcp = {
-        chrome-devtools = {
+        browse = {
           type = "local";
           command = [
-            "${pkgs.chrome-devtools-mcp}/bin/chrome-devtools-mcp"
-            "--autoConnect"
-            "--userDataDir=${heliumUserDataDir}"
+            "${pkgs.opencode-browse}/bin/browse"
+            "mcp"
           ];
+          environment = {
+            OPENCODE_BROWSER_AUTO_UPDATE = "off";
+          };
           enabled = true;
         };
         hark = {
@@ -64,6 +60,8 @@ in
       };
     };
   };
+
+  home.sessionVariables.OPENCODE_BROWSER_AUTO_UPDATE = "off";
 
   xdg.configFile."opencode/plugins/opencode-antigravity-acp".source = pkgs.opencode-antigravity-acp;
 

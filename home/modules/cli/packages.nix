@@ -40,5 +40,6 @@
     annas-mcp
     antigravity-cli
     ntn
+    opencode-browse
   ];
 }

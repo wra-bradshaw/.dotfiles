@@ -2,7 +2,6 @@
 inputs.nixpkgs.lib.composeManyExtensions [
   (import ./annas-mcp.nix { })
   (import ./apfel-llm.nix { })
-  (import ./chrome-devtools-mcp.nix { })
   (import ./foqos.nix { })
   (import ./git-credential-manager.nix { })
   (import ./harlequin.nix { inherit inputs; })
@@ -14,6 +13,7 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./ntn.nix { })
   (import ./opencode.nix { })
   (import ./opencode-antigravity-acp.nix { })
+  (import ./opencode-browse.nix { })
   (import ./rex-app.nix { })
   (import ./vtsls.nix { inherit inputs; })
   (_: prev: { snap = inputs.snap.packages.${prev.stdenv.hostPlatform.system}.default; })
