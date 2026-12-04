@@ -10,6 +10,7 @@
     timewarrior
     gh
     nodejs-slim
+    imagemagickBig
     nodejs-slim.npm
     pnpm
     yarn
