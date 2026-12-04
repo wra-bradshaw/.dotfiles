@@ -20,7 +20,7 @@ let
     };
     "aarch64-darwin" = {
       target = "darwin-arm64";
-      hash = "sha256-3xjPzqx+6ps5kpQtPEkwADQtcorHHYFplQfaG9aKsBo=";
+      hash = "sha256-0I31IUl5YvNVrsRD8iVhACbOg8vyIKfXSbCFfQQgCiE";
     };
   };
 
