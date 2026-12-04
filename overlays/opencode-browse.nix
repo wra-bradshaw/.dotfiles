@@ -12,7 +12,7 @@ let
     };
     "aarch64-linux" = {
       target = "linux-arm64";
-      hash = "sha256-C1UOi2YjmUqUe8mYcEtLxeeW4wcyPeX5R81KvXx9fas=";
+      hash = "sha256-0I31IUl5YvNVrsRD8iVhACbOg8vyIKfXSbCFfQQgCiE";
     };
     "x86_64-darwin" = {
       target = "darwin-x64";
