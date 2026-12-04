@@ -3,7 +3,7 @@ _: final: _prev:
 let
   inherit (final) lib stdenv fetchurl;
 
-  version = "0.1.5";
+  version = "0.3.0";
 
   releaseForSystem = {
     "x86_64-linux" = {
@@ -20,7 +20,7 @@ let
     };
     "aarch64-darwin" = {
       target = "darwin-arm64";
-      hash = "sha256-1jsw2bidBQcKMxDS2AQ14Gq5zDUha4AazGj5aeFCAr8=";
+      hash = "sha256-3xjPzqx+6ps5kpQtPEkwADQtcorHHYFplQfaG9aKsBo=";
     };
   };
 
