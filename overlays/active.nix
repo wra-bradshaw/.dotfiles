@@ -12,7 +12,6 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./lookaway.nix { })
   (import ./ntn.nix { })
   (import ./opencode.nix { })
-  (import ./opencode-antigravity-acp.nix { })
   (import ./opencode-browse.nix { })
   (import ./rex-app.nix { })
   (import ./vtsls.nix { inherit inputs; })

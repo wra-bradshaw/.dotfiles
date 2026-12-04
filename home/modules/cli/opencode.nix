@@ -31,6 +31,7 @@
       Always write math in LaTeX. Inline math is written inline in `\( ... \)`. Display/block level math is written in `$$ ... $$` on _its own new line_.
     '';
     settings = {
+      plugin = [ "@anthonyhaussman/opencode-agy-auth" ];
       mcp = {
         browse = {
           type = "local";
@@ -62,8 +63,6 @@
   };
 
   home.sessionVariables.OPENCODE_BROWSER_AUTO_UPDATE = "off";
-
-  xdg.configFile."opencode/plugins/opencode-antigravity-acp".source = pkgs.opencode-antigravity-acp;
 
   services.opencode-serve = {
     enable = true;
