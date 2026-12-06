@@ -2,11 +2,11 @@ _:
 (_final: prev: {
   foqos = prev.stdenv.mkDerivation (finalAttrs: {
     pname = "foqos";
-    version = "0.1.6";
+    version = "0.1.7";
 
     src = prev.fetchurl {
       url = "https://github.com/awaseem/foqos/releases/download/mac-v${finalAttrs.version}/Foqos-for-Mac-${finalAttrs.version}.dmg";
-      hash = "sha256-yNmqNg0kAv8+7pkDOr9JyBZBaM1qIFIvQkotMr4IEC4=";
+      hash = "sha256-0hK9sb437EmYFJYxuOGVG1Gj5hljoFMejp8AqRtv7z0=";
     };
 
     nativeBuildInputs = [ prev._7zz ];

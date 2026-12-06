@@ -13,8 +13,9 @@
       url = "github:srid/nixos-unified";
     };
 
+    # TODO: Remove workaround: nix-darwin master rolled to 27.05 while nixpkgs is held at 26.11, failing the release assert in eval-config.nix (https://github.com/nix-darwin/nix-darwin/blob/master/eval-config.nix); restore 0.1.* once select-nixpkgs.py moves nixpkgs to 27.05
     nix-darwin = {
-      url = "https://flakehub.com/f/nix-darwin/nix-darwin/0.1.*";
+      url = "github:nix-darwin/nix-darwin/594c680c429be020d7130cc2b17d43c4760d17c7";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     home-manager = {
