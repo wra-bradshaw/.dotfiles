@@ -10,6 +10,7 @@
     extraPackages =
       with pkgs;
       [
+        cook-mcp
         nodejs
         opencode-browse
       ]
@@ -43,6 +44,18 @@
             OPENCODE_BROWSER_AUTO_UPDATE = "off";
           };
           enabled = true;
+        };
+        cook = {
+          type = "local";
+          command = [
+            "${pkgs.cook-mcp}/bin/cook-mcp"
+          ];
+          enabled = true;
+        }
+        // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
+          environment = {
+            COOK_RECIPES_DIR = "${config.home.homeDirectory}/Library/Mobile Documents/com~apple~CloudDocs/Recipes";
+          };
         };
         hark = {
           type = "remote";

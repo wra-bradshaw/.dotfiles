@@ -34,6 +34,8 @@
       active = import ../../overlays/active.nix { inherit inputs; };
       annas-mcp = import ../../overlays/annas-mcp.nix { };
       apfel-llm = import ../../overlays/apfel-llm.nix { };
+      cook-mcp = import ../../overlays/cook-mcp.nix { };
+      cookcli = import ../../overlays/cookcli.nix { };
       foqos = import ../../overlays/foqos.nix { };
       git-credential-manager = import ../../overlays/git-credential-manager.nix { };
       harlequin = import ../../overlays/harlequin.nix { inherit inputs; };

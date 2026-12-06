@@ -40,6 +40,8 @@
     shfmt
     annas-mcp
     antigravity-cli
+    cook-mcp
+    cookcli
     ntn
     opencode-browse
   ];
