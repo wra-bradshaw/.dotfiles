@@ -4,6 +4,7 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./apfel-llm.nix { })
   (import ./cook-mcp.nix { })
   (import ./cookcli.nix { })
+  (import ./cua-driver.nix { })
   (import ./foqos.nix { })
   (import ./git-credential-manager.nix { })
   (import ./harlequin.nix { inherit inputs; })

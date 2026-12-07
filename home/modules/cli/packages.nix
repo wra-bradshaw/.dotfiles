@@ -42,6 +42,7 @@
     antigravity-cli
     cook-mcp
     cookcli
+    cua-driver
     ntn
     opencode-browse
   ];

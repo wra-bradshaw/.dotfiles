@@ -11,6 +11,7 @@
       with pkgs;
       [
         cook-mcp
+        cua-driver
         nodejs
         opencode-browse
       ]
@@ -56,6 +57,14 @@
           environment = {
             COOK_RECIPES_DIR = "${config.home.homeDirectory}/Library/Mobile Documents/com~apple~CloudDocs/Recipes";
           };
+        };
+        cua-driver = {
+          type = "local";
+          command = [
+            "${pkgs.cua-driver}/bin/cua-driver"
+            "mcp"
+          ];
+          enabled = true;
         };
         hark = {
           type = "remote";

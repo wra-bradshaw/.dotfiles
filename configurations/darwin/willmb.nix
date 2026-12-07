@@ -2,6 +2,7 @@
 {
   imports = [
     ../../modules/darwin/system.nix
+    ../../modules/darwin/cua-driver.nix
     ../../modules/darwin/foqos.nix
     ../../darwin/common
   ];
@@ -10,6 +11,7 @@
 
   services.solarWallpaper.enable = true;
   services.tailscale.enable = true;
+  programs.cua-driver.enable = true;
   programs.foqos.enable = true;
 
   nixpkgs.hostPlatform = "aarch64-darwin";
