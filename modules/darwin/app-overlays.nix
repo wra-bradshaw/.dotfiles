@@ -10,23 +10,45 @@ let
   cfg = config.services.appOverlays;
   enabledApps = filterAttrs (_: app: app.enable) cfg.apps;
 
-  overlayHelper = pkgs.stdenv.mkDerivation {
+  overlayHelper = pkgs.swiftPackages.stdenv.mkDerivation {
     pname = "toggle-overlay-app";
-    version = "0.1.0";
+    version = "0.2.0";
 
-    src = ./toggle-overlay-app.m;
+    src = ./toggle-overlay-app;
 
-    dontUnpack = true;
+    nativeBuildInputs = [
+      pkgs.swift
+      pkgs.swiftpm
+    ];
+
+    doCheck = true;
+
     buildPhase = ''
-      $CC -fobjc-arc -framework Cocoa -framework ApplicationServices "$src" -o toggle-overlay-app
+      runHook preBuild
+      swift build -c release --disable-sandbox
+      runHook postBuild
     '';
+
+    checkPhase = ''
+      runHook preCheck
+      swift test --disable-sandbox --enable-swift-testing --disable-xctest
+      runHook postCheck
+    '';
+
     installPhase = ''
+      runHook preInstall
       mkdir -p $out/bin
-      install -m755 toggle-overlay-app $out/bin/toggle-overlay-app
+      binPath="$(swift build -c release --disable-sandbox --show-bin-path)"
+      install -m755 "$binPath/toggle-overlay-app" "$out/bin/toggle-overlay-app"
+      runHook postInstall
     '';
 
     meta.mainProgram = "toggle-overlay-app";
   };
+
+  watchedBundleIds = mapAttrsToList (_: app: app.bundleId) (
+    filterAttrs (_: app: app.autoHideOnFocusLoss) enabledApps
+  );
 
   hotkeyConfig = concatStringsSep "\n" (
     mapAttrsToList (
@@ -38,6 +60,18 @@ in
 {
   options.services.appOverlays = {
     enable = mkEnableOption "floating app overlays";
+
+    autoHideOnFocusLoss = mkOption {
+      type = types.bool;
+      default = true;
+      description = "Whether to run a background watcher that auto-hides overlays when focus moves to another regular app.";
+    };
+
+    focusLossDebounceMs = mkOption {
+      type = types.ints.unsigned;
+      default = 120;
+      description = "Debounce interval in milliseconds before auto-hiding an overlay after focus moves away.";
+    };
 
     apps = mkOption {
       type = types.attrsOf (
@@ -59,6 +93,12 @@ in
               default = null;
               description = "skhd key binding that toggles this app overlay.";
             };
+
+            autoHideOnFocusLoss = mkOption {
+              type = types.bool;
+              default = true;
+              description = "Whether this overlay automatically hides when clicking away to another regular app.";
+            };
           };
         }
       );
@@ -73,6 +113,20 @@ in
       skhdConfig = mkAfter ''
         ${hotkeyConfig}
       '';
+    };
+
+    launchd.user.agents.app-overlays-watch = mkIf (cfg.autoHideOnFocusLoss && watchedBundleIds != [ ]) {
+      serviceConfig = {
+        ProgramArguments = [
+          (getExe overlayHelper)
+          "watch"
+          "--debounce-ms"
+          (toString cfg.focusLossDebounceMs)
+        ] ++ watchedBundleIds;
+        RunAtLoad = true;
+        KeepAlive = true;
+        ProcessType = "Interactive";
+      };
     };
   };
 }
