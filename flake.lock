@@ -558,7 +558,8 @@
         "nixpkgs-vtsls": "nixpkgs-vtsls",
         "nixvim": "nixvim",
         "paneru": "paneru",
-        "snap": "snap"
+        "snap": "snap",
+        "toggle-overlay-app": "toggle-overlay-app"
       }
     },
     "rust-analyzer-src": {
@@ -631,6 +632,26 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "toggle-overlay-app": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796816620,
+        "narHash": "sha256-qKvIMbJZHJL7CJZddrKbTyuOYDWxaY6eMtGFwieBBco=",
+        "owner": "wra-bradshaw",
+        "repo": "toggle-overlay-app",
+        "rev": "060887339c38265b7dfd224309d55cb2a6c1d056",
+        "type": "github"
+      },
+      "original": {
+        "owner": "wra-bradshaw",
+        "repo": "toggle-overlay-app",
         "type": "github"
       }
     },

@@ -58,6 +58,10 @@
       url = "github:wra-bradshaw/dilly-dally";
       flake = false;
     };
+    toggle-overlay-app = {
+      url = "github:wra-bradshaw/toggle-overlay-app";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
