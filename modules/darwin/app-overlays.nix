@@ -10,56 +10,25 @@ let
   cfg = config.services.appOverlays;
   enabledApps = filterAttrs (_: app: app.enable) cfg.apps;
 
-  overlayHelper = pkgs.swiftPackages.stdenv.mkDerivation {
-    pname = "toggle-overlay-app";
-    version = "0.2.0";
-
-    src = ./toggle-overlay-app;
-
-    nativeBuildInputs = [
-      pkgs.swift
-      pkgs.swiftpm
-    ];
-
-    doCheck = true;
-
-    buildPhase = ''
-      runHook preBuild
-      swift build -c release --disable-sandbox
-      runHook postBuild
-    '';
-
-    checkPhase = ''
-      runHook preCheck
-      swift test --disable-sandbox --enable-swift-testing --disable-xctest
-      runHook postCheck
-    '';
-
-    installPhase = ''
-      runHook preInstall
-      mkdir -p $out/bin
-      binPath="$(swift build -c release --disable-sandbox --show-bin-path)"
-      install -m755 "$binPath/toggle-overlay-app" "$out/bin/toggle-overlay-app"
-      runHook postInstall
-    '';
-
-    meta.mainProgram = "toggle-overlay-app";
-  };
-
   watchedBundleIds = mapAttrsToList (_: app: app.bundleId) (
     filterAttrs (_: app: app.autoHideOnFocusLoss) enabledApps
   );
 
   hotkeyConfig = concatStringsSep "\n" (
     mapAttrsToList (
-      _: app:
-      optionalString (app.hotkey != null) "${app.hotkey} : ${getExe overlayHelper} ${app.bundleId}"
+      _: app: optionalString (app.hotkey != null) "${app.hotkey} : ${getExe cfg.package} ${app.bundleId}"
     ) enabledApps
   );
 in
 {
   options.services.appOverlays = {
     enable = mkEnableOption "floating app overlays";
+
+    package = mkOption {
+      type = types.package;
+      default = pkgs.toggle-overlay-app;
+      description = "The toggle-overlay-app package to use.";
+    };
 
     autoHideOnFocusLoss = mkOption {
       type = types.bool;
@@ -118,11 +87,12 @@ in
     launchd.user.agents.app-overlays-watch = mkIf (cfg.autoHideOnFocusLoss && watchedBundleIds != [ ]) {
       serviceConfig = {
         ProgramArguments = [
-          (getExe overlayHelper)
+          (getExe cfg.package)
           "watch"
           "--debounce-ms"
           (toString cfg.focusLossDebounceMs)
-        ] ++ watchedBundleIds;
+        ]
+        ++ watchedBundleIds;
         RunAtLoad = true;
         KeepAlive = true;
         ProcessType = "Interactive";
