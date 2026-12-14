@@ -46,7 +46,6 @@
       opencode = import ../../overlays/opencode.nix { };
       opencode-browse = import ../../overlays/opencode-browse.nix { };
       rex-app = import ../../overlays/rex-app.nix { };
-      vtsls = import ../../overlays/vtsls.nix { inherit inputs; };
     };
   };
 

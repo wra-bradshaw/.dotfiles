@@ -3,8 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
-    # TODO: Remove workaround: vtsls isn't cached for aarch64-darwin at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/vtsls.aarch64-darwin); drop this input and overlays/vtsls.nix together once select-nixpkgs.py reports it cached there
-    nixpkgs-vtsls.url = "github:NixOS/nixpkgs/f4a03c008967841f2a0b3cb7c436fc6fc31671f6";
 
     flake-parts.url = "https://flakehub.com/f/hercules-ci/flake-parts/0.1.*";
     nixos-unified = {
