@@ -2,12 +2,12 @@ _:
 (_final: prev: {
   ntn = prev.stdenv.mkDerivation (finalAttrs: {
     pname = "ntn";
-    version = "0.23.36";
+    version = "0.23.38";
 
     # The npm tarball bundles prebuilt (self-contained) binaries for every platform.
     src = prev.fetchurl {
       url = "https://registry.npmjs.org/ntn/-/ntn-${finalAttrs.version}.tgz";
-      hash = "sha256-ps1YCh+utVkgj2crvb+u8bYb8E8B0d2X3QEKNKSZ1Co=";
+      hash = "sha256-haM32WQPnc7yDiGtqQ9mUXZCOMzbaWGcmx6JPOIFvE8=";
     };
 
     nativeBuildInputs = [ prev.installShellFiles ];
