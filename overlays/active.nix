@@ -6,8 +6,6 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./cookcli.nix { })
   (import ./cua-driver.nix { })
   (import ./foqos.nix { })
-  (import ./git-credential-manager.nix { })
-  (import ./harlequin.nix { inherit inputs; })
   (import ./helium.nix { })
   (import ./hex.nix { })
   (import ./ical.nix { })
@@ -17,7 +15,6 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./opencode.nix { })
   (import ./opencode-browse.nix { })
   (import ./rex-app.nix { })
-  (import ./vtsls.nix { inherit inputs; })
   (_: prev: { snap = inputs.snap.packages.${prev.stdenv.hostPlatform.system}.default; })
   (_: prev: { cf-nix-cache = inputs.cf-nix-cache.packages.${prev.stdenv.hostPlatform.system}.cli; })
   (

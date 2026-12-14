@@ -4,9 +4,9 @@ _:
   let
     inherit (prev) lib;
 
-    version = "0.13.1";
-    commit = "d75e817";
-    date = "2026-10-28T11:00:32Z";
+    version = "0.14.1";
+    commit = "daa6e80";
+    date = "2026-12-13T06:34:56Z";
   in
   {
     ical = prev.buildGoModule (finalAttrs: {
@@ -17,10 +17,10 @@ _:
         owner = "BRO3886";
         repo = "ical";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-k9TL/l/UWoF/Gcn5T+wJrtQsoLwc+pfTfjPiexsm3MY=";
+        hash = "sha256-tpNLgiwGAgdrgOrgaTkRKa/BIG3T5K+O9w2iSFJ91Cg=";
       };
 
-      vendorHash = "sha256-0RpCUpExlbZS5UIjdWlPteyLqE2Ff0cH3MnT4Et+Us4=";
+      vendorHash = "sha256-5fN91bEExMp3q9TeWU8gXMTM2zFz2eHs64Mzk3ku5fQ=";
 
       ldflags = [
         "-X main.version=v${version}"

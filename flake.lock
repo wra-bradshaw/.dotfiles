@@ -19,11 +19,11 @@
     "brew-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1796854101,
-        "narHash": "sha256-76vaO/p1rpV4mKIQAB3cM7ef9mcVAc50kRhXsuZQc2E=",
+        "lastModified": 1797236939,
+        "narHash": "sha256-IDVoUXe7frplO9JCp1ot2BXmWTMZU6qGvBhBUh77SbY=",
         "owner": "BatteredBunny",
         "repo": "brew-api",
-        "rev": "94e5d3bdb777b8a1d0e1d742c50ab6cb6ebe861e",
+        "rev": "8e8dc41bf07a8b110f7d8e195b680c2b828ca308",
         "type": "github"
       },
       "original": {
@@ -206,12 +206,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
-        "revCount": 7688,
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "revCount": 7695,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7688%2Brev-24e60be4c1e46ad242ef55631be1eabcb5f4065e/01a25913-56fb-7b63-b0fe-1bba42f25464/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7695%2Brev-e07373d2912055ee814b53067971ab098ac153d6/01a26dc8-2f5b-7281-8b11-f7972f6c669b/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -240,12 +240,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1796878744,
-        "narHash": "sha256-TcdmlkzqMavU4NHHC7Deie2bKUZz0iSEzqiWGbw3sks=",
-        "rev": "717413d2631cbbb0e91264f5bab4e63d08d1a990",
-        "revCount": 1807,
+        "lastModified": 1797226627,
+        "narHash": "sha256-32SucM4sEU0feK/ONHKZzNDV7ek8kJPSSB8+wgKOD5M=",
+        "rev": "153d8ffa474ecde04ee58676f142dc9ecf409de0",
+        "revCount": 1881,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1807%2Brev-717413d2631cbbb0e91264f5bab4e63d08d1a990/01a25e52-6204-75d3-ac3a-b4bd10738743/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1881%2Brev-153d8ffa474ecde04ee58676f142dc9ecf409de0/01a27314-1288-7a00-9d5f-c878711747f5/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -299,18 +299,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1795747999,
-        "narHash": "sha256-VTPsIOYem/zQCO1QF3cpa4pLg2EoexjX5R1u3fs3L4k=",
-        "owner": "nix-darwin",
-        "repo": "nix-darwin",
-        "rev": "594c680c429be020d7130cc2b17d43c4760d17c7",
-        "type": "github"
+        "lastModified": 1797128794,
+        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
+        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+        "revCount": 2509,
+        "type": "tarball",
+        "url": "https://api.flakehub.com/f/pinned/nix-darwin/nix-darwin/0.1.2509%2Brev-0f13334274c6c670d300fbe7d1fef7d806e43465/01a26d46-0219-77a1-ba66-75b2c3013028/source.tar.gz"
       },
       "original": {
-        "owner": "nix-darwin",
-        "repo": "nix-darwin",
-        "rev": "594c680c429be020d7130cc2b17d43c4760d17c7",
-        "type": "github"
+        "type": "tarball",
+        "url": "https://flakehub.com/f/nix-darwin/nix-darwin/0.1.%2A"
       }
     },
     "nix-darwin_3": {
@@ -337,11 +335,11 @@
     },
     "nixos-unified": {
       "locked": {
-        "lastModified": 1791824977,
-        "narHash": "sha256-QKe/MdE2s5D68pS1SZ224b6x082Cw/SUmpMjgFVbPwc=",
+        "lastModified": 1797180066,
+        "narHash": "sha256-/TFLD0P03mt0J25y80wwT/sdbKvSodFShgWkD/IESFQ=",
         "owner": "srid",
         "repo": "nixos-unified",
-        "rev": "94773b76bb1f48ad128e174c132f95fb25aefe12",
+        "rev": "636397c4ba9da32bb31dd2cda66b5036e5fba76a",
         "type": "github"
       },
       "original": {
@@ -352,33 +350,17 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
-        "type": "github"
-      }
-    },
-    "nixpkgs-harlequin": {
-      "locked": {
-        "lastModified": 1795249095,
-        "narHash": "sha256-8JDgyVvWUZg5m9hNlL8Ge9aT647ng3Ukc8NPMiKNTPQ=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "93a9ed0a866099a230ed5146a5bb7d16fd5c9b14",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "93a9ed0a866099a230ed5146a5bb7d16fd5c9b14",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       }
     },
@@ -424,22 +406,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
-        "type": "github"
-      }
-    },
-    "nixpkgs-vtsls": {
-      "locked": {
-        "lastModified": 1794042290,
-        "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
         "type": "github"
       }
     },
@@ -554,8 +520,6 @@
         "nix-darwin": "nix-darwin_2",
         "nixos-unified": "nixos-unified",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-harlequin": "nixpkgs-harlequin",
-        "nixpkgs-vtsls": "nixpkgs-vtsls",
         "nixvim": "nixvim",
         "paneru": "paneru",
         "snap": "snap",

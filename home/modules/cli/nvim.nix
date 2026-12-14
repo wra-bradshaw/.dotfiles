@@ -356,8 +356,7 @@
         clangd.enable = true;
         nixd.enable = true;
         astro.enable = true;
-        # TODO: Remove workaround: swiftc is marked broken in nixpkgs on Linux; enable everywhere once swift evaluates on aarch64-linux
-        sourcekit.enable = pkgs.stdenv.hostPlatform.isDarwin;
+        sourcekit.enable = true;
         ty.enable = true;
         tailwindcss.enable = true;
         yamlls = {
