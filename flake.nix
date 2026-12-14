@@ -5,8 +5,6 @@
     nixpkgs.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
     # TODO: Remove workaround: vtsls isn't cached for aarch64-darwin at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/vtsls.aarch64-darwin); drop this input and overlays/vtsls.nix together once select-nixpkgs.py reports it cached there
     nixpkgs-vtsls.url = "github:NixOS/nixpkgs/f4a03c008967841f2a0b3cb7c436fc6fc31671f6";
-    # TODO: Remove workaround: harlequin isn't cached for aarch64-linux at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/harlequin.aarch64-linux); drop this input and overlays/harlequin.nix together once select-nixpkgs.py reports it cached there
-    nixpkgs-harlequin.url = "github:NixOS/nixpkgs/93a9ed0a866099a230ed5146a5bb7d16fd5c9b14";
 
     flake-parts.url = "https://flakehub.com/f/hercules-ci/flake-parts/0.1.*";
     nixos-unified = {
