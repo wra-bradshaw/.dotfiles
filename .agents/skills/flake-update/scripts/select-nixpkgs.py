@@ -279,7 +279,26 @@ def analyse(cand, base, specs, revs, current, max_pins):
     walks = {h: Walk(h, specs[h], rev) for h in specs}
     tops_by_attr, problems = {}, []
     for h, w in walks.items():
-        blockers = {d for d in w.real if stem(d) not in base[h].names()}
+        already_built = {d for d in w.real if stem(d) in base[h].names()}
+        new_real = w.real - already_built
+        if not new_real:
+            continue
+        # Derivations reachable without going through already-locally-built ones are always
+        # upstream blockers. Those only reachable underneath already-locally-built derivations
+        # may be private build artifacts that happened to collide with cache.nixos.org at the
+        # baseline revision; only keep them if they correspond to a nixpkgs package (or are
+        # depended on by one).
+        direct = w.deps(w.root, avoid=already_built) & new_real
+        indirect = new_real - direct
+        kept_indirect = set()
+        if indirect:
+            ind_resolved = w.resolve(g for d in indirect for g in attr_guesses(w, d))
+            kept_indirect = {
+                d for d in indirect if any(ind_resolved.get(g) == d for g in attr_guesses(w, d))
+            }
+            if kept_indirect:
+                kept_indirect |= set().union(*(w.deps(d) & indirect for d in kept_indirect))
+        blockers = direct | kept_indirect
         if not blockers:
             continue
         below = set().union(*(w.deps(b) for b in blockers))
