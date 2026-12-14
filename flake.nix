@@ -2,7 +2,7 @@
   description = "Will's macOS and NixOS systems";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/619c39f6eac5d1ed6b8f073a9414baf7034b2356";
+    nixpkgs.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
     # TODO: Remove workaround: vtsls isn't cached for aarch64-darwin at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/vtsls.aarch64-darwin); drop this input and overlays/vtsls.nix together once select-nixpkgs.py reports it cached there
     nixpkgs-vtsls.url = "github:NixOS/nixpkgs/f4a03c008967841f2a0b3cb7c436fc6fc31671f6";
     # TODO: Remove workaround: harlequin isn't cached for aarch64-linux at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/harlequin.aarch64-linux); drop this input and overlays/harlequin.nix together once select-nixpkgs.py reports it cached there
