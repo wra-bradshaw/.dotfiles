@@ -19,11 +19,11 @@
     "brew-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1797236939,
-        "narHash": "sha256-IDVoUXe7frplO9JCp1ot2BXmWTMZU6qGvBhBUh77SbY=",
+        "lastModified": 1797458824,
+        "narHash": "sha256-9s5+RjDvFVNIUldsok6o14CfioNtWXl1/Vr8TThK1IM=",
         "owner": "BatteredBunny",
         "repo": "brew-api",
-        "rev": "8e8dc41bf07a8b110f7d8e195b680c2b828ca308",
+        "rev": "6554439fc43c7ed927aa0a764fccbe89eeea24e1",
         "type": "github"
       },
       "original": {
@@ -206,12 +206,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
-        "revCount": 7695,
+        "lastModified": 1797414674,
+        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "revCount": 7701,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7695%2Brev-e07373d2912055ee814b53067971ab098ac153d6/01a26dc8-2f5b-7281-8b11-f7972f6c669b/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7701%2Brev-e101d9a9c6366e12006d2e540d8491b6396fe568/01a27e43-e612-77f1-88b8-23f4c89b164d/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -240,12 +240,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797226627,
-        "narHash": "sha256-32SucM4sEU0feK/ONHKZzNDV7ek8kJPSSB8+wgKOD5M=",
-        "rev": "153d8ffa474ecde04ee58676f142dc9ecf409de0",
-        "revCount": 1881,
+        "lastModified": 1797436358,
+        "narHash": "sha256-H2izMV1onQ97lp8rKHP60kx87Rf/kY/fmcI0hKLuwPk=",
+        "rev": "0914d6d20bd29d01c6d3e7a744c1975cb23c8410",
+        "revCount": 1886,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1881%2Brev-153d8ffa474ecde04ee58676f142dc9ecf409de0/01a27314-1288-7a00-9d5f-c878711747f5/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1886%2Brev-0914d6d20bd29d01c6d3e7a744c1975cb23c8410/01a27fad-b63b-7433-b4ee-6712d6db1e57/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -299,12 +299,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797128794,
-        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
-        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
-        "revCount": 2509,
+        "lastModified": 1797294600,
+        "narHash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4=",
+        "rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
+        "revCount": 2517,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-darwin/nix-darwin/0.1.2509%2Brev-0f13334274c6c670d300fbe7d1fef7d806e43465/01a26d46-0219-77a1-ba66-75b2c3013028/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-darwin/nix-darwin/0.1.2517%2Brev-ae70586711ad0be3f5a17b542809c9bc190f207a/01a27725-c0af-7582-aa2f-1c840d4638ec/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -444,11 +444,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796807975,
-        "narHash": "sha256-jZracsK04tcES2p6k727NZTp1rnp3Pv+2p5cFPwZxBA=",
+        "lastModified": 1797406545,
+        "narHash": "sha256-5dEVbhHZh0cevkjU4KSvg4fPfoEjLaY1t7aaoFOAb4w=",
         "owner": "karinushka",
         "repo": "paneru",
-        "rev": "6e9ccda9e623e5bb775fcaae24aa6f4741a3962b",
+        "rev": "b23d219c1158eaa16695014aab3fb8ecbaf396c3",
         "type": "github"
       },
       "original": {
@@ -606,11 +606,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796816620,
-        "narHash": "sha256-qKvIMbJZHJL7CJZddrKbTyuOYDWxaY6eMtGFwieBBco=",
+        "lastModified": 1797273040,
+        "narHash": "sha256-p/AP3T2+vzaRB3rFB+NiNP5IIo62F4lQ8623F7p1eXE=",
         "owner": "wra-bradshaw",
         "repo": "toggle-overlay-app",
-        "rev": "060887339c38265b7dfd224309d55cb2a6c1d056",
+        "rev": "fa144a898f803caef12e1a89eb1bf9f54b02d65a",
         "type": "github"
       },
       "original": {
