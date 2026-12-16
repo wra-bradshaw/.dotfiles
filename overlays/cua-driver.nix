@@ -52,6 +52,7 @@ in
       final.libxkbcommon
       final.libx11
       final.libxi
+      final.libXtst
     ];
 
     installPhase =
