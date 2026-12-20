@@ -13,7 +13,6 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./karagoz-mcp.nix { })
   (import ./lookaway.nix { })
   (import ./ntn.nix { })
-  (import ./opencode.nix { })
   (import ./opencode-browse.nix { })
   (import ./rex-app.nix { })
   (_: prev: { snap = inputs.snap.packages.${prev.stdenv.hostPlatform.system}.default; })

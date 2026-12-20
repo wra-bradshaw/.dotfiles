@@ -44,7 +44,6 @@
       ical = import ../../overlays/ical.nix { };
       karagoz-mcp = import ../../overlays/karagoz-mcp.nix { };
       lookaway = import ../../overlays/lookaway.nix { };
-      opencode = import ../../overlays/opencode.nix { };
       opencode-browse = import ../../overlays/opencode-browse.nix { };
       rex-app = import ../../overlays/rex-app.nix { };
     };
