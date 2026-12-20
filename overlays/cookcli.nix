@@ -3,24 +3,24 @@ _: final: _prev:
 let
   inherit (final) lib stdenv fetchurl;
 
-  version = "0.43.0";
+  version = "0.43.1";
 
   releaseForSystem = {
     "x86_64-linux" = {
       target = "linux-x86_64-musl";
-      hash = "sha256-MhLLYflqM0OYxAGBRgdYb5qjTQUoz8Xrndc/ZadXqwM=";
+      hash = "sha256-1iJFlXj+e44ZKyyRYfN1W+dBatqWyET54wjMhRDZ1rU=";
     };
     "aarch64-linux" = {
       target = "linux-aarch64-musl";
-      hash = "sha256-OaA2iZQih3mbK1Ul/voAIz88Ph0TIHZwdMGWcqUsBYk=";
+      hash = "sha256-8Yy76uTJbqPAwqm1FbMN1J4dPnaOkFi/PoAnHKRoES0=";
     };
     "x86_64-darwin" = {
       target = "macos-x86_64";
-      hash = "sha256-E3OQp/3VAMPVsBgaymL/G9GSoL6XlJPp7AYG4+BWPAI=";
+      hash = "sha256-N9MhwA2t+24ue7lFF7rhHN4Ta6NluuGDGKLY/Nfuo5g=";
     };
     "aarch64-darwin" = {
       target = "macos-aarch64";
-      hash = "sha256-kfqQpGzF9Elhpe6gHOFcWVJenvNeY6V5p2IQ7dPKoqA=";
+      hash = "sha256-zSVv6em7UiziJYd3Vfq3Dw/ydM2RZOOGr6LtRk3V1Wc=";
     };
   };
 

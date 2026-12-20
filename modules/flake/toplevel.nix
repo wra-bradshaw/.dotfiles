@@ -38,12 +38,12 @@
       cookcli = import ../../overlays/cookcli.nix { };
       cua-driver = import ../../overlays/cua-driver.nix { };
       foqos = import ../../overlays/foqos.nix { };
+      git-credential-manager = import ../../overlays/git-credential-manager.nix { inherit inputs; };
       helium = import ../../overlays/helium.nix { };
       hex = import ../../overlays/hex.nix { };
       ical = import ../../overlays/ical.nix { };
       karagoz-mcp = import ../../overlays/karagoz-mcp.nix { };
       lookaway = import ../../overlays/lookaway.nix { };
-      opencode = import ../../overlays/opencode.nix { };
       opencode-browse = import ../../overlays/opencode-browse.nix { };
       rex-app = import ../../overlays/rex-app.nix { };
     };

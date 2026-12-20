@@ -19,11 +19,11 @@
     "brew-api": {
       "flake": false,
       "locked": {
-        "lastModified": 1797458824,
-        "narHash": "sha256-9s5+RjDvFVNIUldsok6o14CfioNtWXl1/Vr8TThK1IM=",
+        "lastModified": 1797784988,
+        "narHash": "sha256-w6LPdnuOP2VKQfHqyEY56UtJiEotgfxTfEcMfQFqKUo=",
         "owner": "BatteredBunny",
         "repo": "brew-api",
-        "rev": "6554439fc43c7ed927aa0a764fccbe89eeea24e1",
+        "rev": "f38365d4917bc940693955c5b1a880c6ed11d96b",
         "type": "github"
       },
       "original": {
@@ -206,12 +206,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
-        "revCount": 7701,
+        "lastModified": 1797701612,
+        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+        "revCount": 7706,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7701%2Brev-e101d9a9c6366e12006d2e540d8491b6396fe568/01a27e43-e612-77f1-88b8-23f4c89b164d/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/home-manager/0.1.7706%2Brev-3c830b3ed879d0919da958ec9f3e30ab54e736bc/01a28f5f-cbfe-75f2-bb9a-aedeecde3764/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -240,12 +240,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797436358,
-        "narHash": "sha256-H2izMV1onQ97lp8rKHP60kx87Rf/kY/fmcI0hKLuwPk=",
-        "rev": "0914d6d20bd29d01c6d3e7a744c1975cb23c8410",
-        "revCount": 1886,
+        "lastModified": 1797684064,
+        "narHash": "sha256-tWlEODj1EBsOHxA2XiAiNhT67ZTDn21G8Z2KMV05p2g=",
+        "rev": "b89e9e797d8404d7b8a3dce620e13c52b44de8d4",
+        "revCount": 1895,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1886%2Brev-0914d6d20bd29d01c6d3e7a744c1975cb23c8410/01a27fad-b63b-7433-b4ee-6712d6db1e57/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/y3owk1n/neru/0.1.1895%2Brev-b89e9e797d8404d7b8a3dce620e13c52b44de8d4/01a28e59-e877-78d0-b6bf-b966e1b3dcb9/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -299,12 +299,12 @@
         ]
       },
       "locked": {
-        "lastModified": 1797294600,
-        "narHash": "sha256-7KdsVYT/7OLM3q+UHeRBkc1SDps+5JZVy4s41kUjAI4=",
-        "rev": "ae70586711ad0be3f5a17b542809c9bc190f207a",
-        "revCount": 2517,
+        "lastModified": 1797704897,
+        "narHash": "sha256-zSyRea/mnNy15YCqh1lnbk+9x14NIbIjcvKBaXjFzQk=",
+        "rev": "1396a335e0dc37fe89054a3ebb8dca21361af30d",
+        "revCount": 2523,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-darwin/nix-darwin/0.1.2517%2Brev-ae70586711ad0be3f5a17b542809c9bc190f207a/01a27725-c0af-7582-aa2f-1c840d4638ec/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-darwin/nix-darwin/0.1.2523%2Brev-1396a335e0dc37fe89054a3ebb8dca21361af30d/01a28f9d-67c7-78e2-8552-cb1d934a8c33/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -350,17 +350,33 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797256537,
-        "narHash": "sha256-QIzgOLs/p0uKpRZtU7d/7knPZcySQOLh6c7C5qun2bg=",
+        "lastModified": 1797493581,
+        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "898d20eb25585b8c1943adfe41b3da52a14f4575",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "898d20eb25585b8c1943adfe41b3da52a14f4575",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "type": "github"
+      }
+    },
+    "nixpkgs-git-credential-manager": {
+      "locked": {
+        "lastModified": 1797314405,
+        "narHash": "sha256-2VVwU8LVi3pCaTKz7EF8w75z/H5ATOS0bn8xeiRgv70=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
         "type": "github"
       }
     },
@@ -520,6 +536,7 @@
         "nix-darwin": "nix-darwin_2",
         "nixos-unified": "nixos-unified",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-git-credential-manager": "nixpkgs-git-credential-manager",
         "nixvim": "nixvim",
         "paneru": "paneru",
         "snap": "snap",
