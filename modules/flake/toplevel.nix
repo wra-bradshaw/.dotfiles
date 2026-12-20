@@ -38,6 +38,7 @@
       cookcli = import ../../overlays/cookcli.nix { };
       cua-driver = import ../../overlays/cua-driver.nix { };
       foqos = import ../../overlays/foqos.nix { };
+      git-credential-manager = import ../../overlays/git-credential-manager.nix { inherit inputs; };
       helium = import ../../overlays/helium.nix { };
       hex = import ../../overlays/hex.nix { };
       ical = import ../../overlays/ical.nix { };

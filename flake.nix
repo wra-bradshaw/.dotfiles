@@ -3,6 +3,8 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575";
+    # TODO: Remove workaround: git-credential-manager isn't cached for aarch64-linux at the main nixpkgs revision (https://hydra.nixos.org/job/nixpkgs/unstable/git-credential-manager.aarch64-linux); drop this input and overlays/git-credential-manager.nix together once select-nixpkgs.py reports it cached there
+    nixpkgs-git-credential-manager.url = "github:NixOS/nixpkgs/082643466abda56ec087bdb1279e1e1777d9c5ca";
 
     flake-parts.url = "https://flakehub.com/f/hercules-ci/flake-parts/0.1.*";
     nixos-unified = {

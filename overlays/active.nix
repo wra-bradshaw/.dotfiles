@@ -6,6 +6,7 @@ inputs.nixpkgs.lib.composeManyExtensions [
   (import ./cookcli.nix { })
   (import ./cua-driver.nix { })
   (import ./foqos.nix { })
+  (import ./git-credential-manager.nix { inherit inputs; })
   (import ./helium.nix { })
   (import ./hex.nix { })
   (import ./ical.nix { })
