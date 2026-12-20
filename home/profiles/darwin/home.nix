@@ -1,4 +1,5 @@
 {
+  config,
   nix-colors,
   ...
 }:
@@ -18,4 +19,8 @@
   programs.home-manager.enable = true;
 
   xdg.enable = true;
+
+  # ~/iCloud -> the macOS iCloud Drive directory (darwin profile only).
+  home.file."iCloud".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/Library/Mobile Documents/com~apple~CloudDocs";
 }

@@ -39,7 +39,6 @@
     shellcheck
     shfmt
     annas-mcp
-    antigravity-cli
     cook-mcp
     cookcli
     cua-driver

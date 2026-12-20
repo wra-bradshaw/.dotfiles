@@ -16,5 +16,6 @@
     brewCasks.mysqlworkbench
     brewCasks."t3-code@nightly"
     rex-app
+    brewCasks.iina
   ];
 }

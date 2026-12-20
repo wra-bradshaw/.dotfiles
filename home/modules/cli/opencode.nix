@@ -66,10 +66,6 @@
           ];
           enabled = true;
         };
-        hark = {
-          type = "remote";
-          url = "https://hark.fyi/mcp";
-        };
       }
       // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
         karagoz = {
