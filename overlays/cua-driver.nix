@@ -3,24 +3,24 @@ _: final: _prev:
 let
   inherit (final) lib stdenv fetchurl;
 
-  version = "0.79.3";
+  version = "0.85.0";
 
   releaseForSystem = {
     "x86_64-linux" = {
       asset = "cua-driver-rs-${version}-linux-x86_64-binary.tar.gz";
-      hash = "sha256-Mbj51kcIfm5pArSG90JhDxfId2yBfjZQhd33FSU4m7A=";
+      hash = "sha256-f9J5drI/WYbpRxpFNraK+lLM4SDrbrF55b/THlUm4aw=";
     };
     "aarch64-linux" = {
       asset = "cua-driver-rs-${version}-linux-arm64-binary.tar.gz";
-      hash = "sha256-6vFHnrmARDhSez8NYU9d07QvwrzilGF3CBox3ikzNNQ=";
+      hash = "sha256-zh913N7+3XULLkptORrmcrMt2YJ9NgYhQO0FhBAZ9gk=";
     };
     "x86_64-darwin" = {
       asset = "cua-driver-rs-${version}-darwin-universal.tar.gz";
-      hash = "sha256-7NOP+d2LCOTJcrtNWu3DxEfDeSpcieWycIQozGagbnI=";
+      hash = "sha256-fyYrflwU/3jrxw+MMsZboLIgJVtcSt5KHKGO/GGycgc=";
     };
     "aarch64-darwin" = {
       asset = "cua-driver-rs-${version}-darwin-universal.tar.gz";
-      hash = "sha256-7NOP+d2LCOTJcrtNWu3DxEfDeSpcieWycIQozGagbnI=";
+      hash = "sha256-fyYrflwU/3jrxw+MMsZboLIgJVtcSt5KHKGO/GGycgc=";
     };
   };
 
