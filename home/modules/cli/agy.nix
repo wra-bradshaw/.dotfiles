@@ -29,6 +29,10 @@
 
       # opencode: cli.animations = true
       runningLightSpeed = "medium";
+
+      # Full-screen TUI in the alternate screen buffer, not inline.
+      # /config: Rendering Mode.
+      altScreenMode = "always";
     };
 
     # Same global context as opencode's AGENTS.md.
