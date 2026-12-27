@@ -3,24 +3,24 @@ _: final: _prev:
 let
   inherit (final) lib stdenv fetchurl;
 
-  version = "0.85.0";
+  version = "0.87.0";
 
   releaseForSystem = {
     "x86_64-linux" = {
       asset = "cua-driver-rs-${version}-linux-x86_64-binary.tar.gz";
-      hash = "sha256-f9J5drI/WYbpRxpFNraK+lLM4SDrbrF55b/THlUm4aw=";
+      hash = "sha256-gCBtWkVz+fjtAz3K21ss6zX8C3S/0wdHVvYJtci+0TE=";
     };
     "aarch64-linux" = {
       asset = "cua-driver-rs-${version}-linux-arm64-binary.tar.gz";
-      hash = "sha256-zh913N7+3XULLkptORrmcrMt2YJ9NgYhQO0FhBAZ9gk=";
+      hash = "sha256-OJHlt27LhvgkdAGUKuzzqCsxlFIGoBkav46HVPwQQAM=";
     };
     "x86_64-darwin" = {
       asset = "cua-driver-rs-${version}-darwin-universal.tar.gz";
-      hash = "sha256-fyYrflwU/3jrxw+MMsZboLIgJVtcSt5KHKGO/GGycgc=";
+      hash = "sha256-q5upPyFnNTK9zSBv/8JibUgFbiSZ73w8jsNQjnJyowA=";
     };
     "aarch64-darwin" = {
       asset = "cua-driver-rs-${version}-darwin-universal.tar.gz";
-      hash = "sha256-fyYrflwU/3jrxw+MMsZboLIgJVtcSt5KHKGO/GGycgc=";
+      hash = "sha256-q5upPyFnNTK9zSBv/8JibUgFbiSZ73w8jsNQjnJyowA=";
     };
   };
 
@@ -78,7 +78,6 @@ in
         ''
           runHook preInstall
           install -Dm755 cua-driver "$out/bin/cua-driver"
-          install -Dm755 cua-cursor-theme "$out/bin/cua-cursor-theme"
           if [ -d wayland-helper ]; then
             mkdir -p "$out/share/cua-driver"
             cp -R wayland-helper "$out/share/cua-driver/"
