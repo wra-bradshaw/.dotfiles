@@ -66,6 +66,11 @@
           ];
           enabled = true;
         };
+        notion = {
+          type = "remote";
+          url = "https://mcp.notion.com/mcp";
+          enabled = true;
+        };
       }
       // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
         karagoz = {

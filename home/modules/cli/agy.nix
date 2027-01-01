@@ -57,6 +57,9 @@
         command = "${pkgs.cua-driver}/bin/cua-driver";
         args = [ "mcp" ];
       };
+      notion = {
+        url = "https://mcp.notion.com/mcp";
+      };
     }
     // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
       karagoz = {
