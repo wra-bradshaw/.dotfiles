@@ -62,6 +62,9 @@
       };
     }
     // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
+      discord = {
+        url = "http://127.0.0.1:7326/mcp";
+      };
       karagoz = {
         command = "${pkgs.karagoz-mcp}/bin/karagoz";
         args = [ "mcp" ];

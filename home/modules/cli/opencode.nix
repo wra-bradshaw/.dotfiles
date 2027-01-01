@@ -73,6 +73,11 @@
         };
       }
       // lib.optionalAttrs pkgs.stdenv.hostPlatform.isDarwin {
+        discord = {
+          type = "remote";
+          url = "http://127.0.0.1:7326/mcp";
+          enabled = true;
+        };
         karagoz = {
           type = "local";
           command = [

@@ -7,6 +7,7 @@
     # ./omniwm.nix # disabled in favor of paneru; kept for easy rollback
     ./ghostty.nix
     ./rex.nix
+    ./vesktop.nix
     ./zotero.nix
     ./copy-apps.nix
     ./chromium-module.nix

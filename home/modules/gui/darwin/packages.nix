@@ -3,7 +3,6 @@
   home.packages = with pkgs; [
     brewCasks.anki
     brewCasks.audacity
-    brewCasks.discord
     brewCasks.jan
     lookaway
     brewCasks.syntax-highlight
