@@ -46,6 +46,7 @@
       lookaway = import ../../overlays/lookaway.nix { };
       opencode-browse = import ../../overlays/opencode-browse.nix { };
       rex-app = import ../../overlays/rex-app.nix { };
+      vencord-mcp = import ../../overlays/vencord-mcp.nix { };
     };
   };
 
