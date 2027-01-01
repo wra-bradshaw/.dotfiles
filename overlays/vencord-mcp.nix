@@ -10,19 +10,37 @@ _:
     };
   in
   {
-    vencord = prev.vencord.overrideAttrs (old: {
-      postPatch = (old.postPatch or "") + ''
-        mkdir -p src/userplugins
-        cp -R ${vencordMcpSrc}/plugin src/userplugins/mcp.desktop
-        chmod -R u+w src/userplugins/mcp.desktop
+    vencord = prev.vencord.overrideAttrs (
+      finalAttrs: old: {
+        # TODO: Remove workaround: nixpkgs's vencord 1.15.20 crashes when opening ConfirmModal on current Discord Web (fixed in v1.15.21); drop the version/src/pnpmDeps override once nixpkgs ships vencord >= 1.15.21
+        version = "1.15.22";
 
-        # Allow Antigravity CLI/App/IDE's OAuth redirect URI alongside loopback URIs
-        # during RFC 7591 Dynamic Client Registration.
-        substituteInPlace src/userplugins/mcp.desktop/server/OAuth.ts \
-          --replace-fail \
-            'return url.protocol === "http:" && isLoopbackHost(url.hostname);' \
-            'return uri === "https://antigravity.google/oauth-callback" || (url.protocol === "http:" && isLoopbackHost(url.hostname));'
-      '';
-    });
+        src = prev.fetchFromGitHub {
+          owner = "Vendicated";
+          repo = "Vencord";
+          tag = "v${finalAttrs.version}";
+          hash = "sha256-cpMJLNVFCONAGSRxY7Mq5SLnvzD0pLl4GzqRwunR/ek=";
+        };
+
+        inherit (old) pnpmDeps;
+
+        env = (old.env or { }) // {
+          VENCORD_HASH = finalAttrs.version;
+        };
+
+        postPatch = (old.postPatch or "") + ''
+          mkdir -p src/userplugins
+          cp -R ${vencordMcpSrc}/plugin src/userplugins/mcp.desktop
+          chmod -R u+w src/userplugins/mcp.desktop
+
+          # Allow Antigravity CLI/App/IDE's OAuth redirect URI alongside loopback URIs
+          # during RFC 7591 Dynamic Client Registration.
+          substituteInPlace src/userplugins/mcp.desktop/server/OAuth.ts \
+            --replace-fail \
+              'return url.protocol === "http:" && isLoopbackHost(url.hostname);' \
+              'return uri === "https://antigravity.google/oauth-callback" || (url.protocol === "http:" && isLoopbackHost(url.hostname));'
+        '';
+      }
+    );
   }
 )
